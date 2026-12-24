@@ -137,7 +137,7 @@ class Datasheet:
         """
         Paginate to get data
         """
-        params = {}
+        params = {"fieldKey": self.field_key}
         for key in kwargs:
             if key in API_GET_DATASHEET_QS_SET:
                 params_value = kwargs.get(key)
