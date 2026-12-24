@@ -23,6 +23,6 @@ setuptools.setup(
         "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
     ],
-    python_requires=">=3.6",
-    install_requires=["requests<=2.31.0", "pydantic==1.7", "environs<=9.5.0"],
+    python_requires=">=3.8",
+    install_requires=["requests>=2.31,<3", "pydantic>=2.5.3,<3", "environs>=9.5,<10", "marshmallow>=3.20,<4"],
 )

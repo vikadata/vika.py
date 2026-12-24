@@ -2,6 +2,7 @@ name: Python Auto Test
 
 on:
   push:
+    branches-ignore: ["release/**"]
 
 jobs:
   unit_test:
