@@ -148,7 +148,7 @@ class Datasheet:
         if is_v3:
             endpoint = self._record_api_endpoint_v3
 
-        params = {}
+        params = {"fieldKey": self.field_key}
         for key in kwargs:
             if key in API_GET_DATASHEET_QS_SET:
                 params_value = kwargs.get(key)
